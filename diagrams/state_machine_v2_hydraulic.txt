@@ -1,0 +1,78 @@
+CHAPTER 11 HYDRAULIC DIAGRAM (VERSION 2)
+----------------------------------------
+
+Legend:
+- Pressure = liquidity, collateral, time, vendor behavior
+- Valves = transitions between states
+- Chambers = states
+- Predators = actors entering when pressure breaches
+
+                 [ PRESSURE INPUTS ]
+                 Liquidity | Collateral | Time | Vendors
+                 ---------------------------------------
+                                |
+                                v
+
+   ┌───────────────────────────────────────────────────────────┐
+   │                    PRE_DISTRESS (Low Pressure)            │
+   │  Stable liquidity, cooperative vendors, loose covenants   │
+   └───────────────────────────────────────────────────────────┘
+                                |
+                                | Valve: Runway Compression
+                                v
+
+   ┌───────────────────────────────────────────────────────────┐
+   │                 EARLY_DISTRESS (Rising Pressure)          │
+   │  Vendor tightening, auditor caution, covenant shrinkage   │
+   │  Predator seepage: trade creditors, distressed funds      │
+   └───────────────────────────────────────────────────────────┘
+                                |
+                                | Valve: Liquidity Cliff Visible
+                                v
+
+   ┌───────────────────────────────────────────────────────────┐
+   │                 ACUTE_DISTRESS (Pressure Spike)           │
+   │  Covenant breach, collateral deterioration, COD vendors   │
+   │  Predator breach: loan-to-own, vultures, private credit   │
+   └───────────────────────────────────────────────────────────┘
+                                |
+                                | Valve: Filing Decision
+                                v
+
+   ┌───────────────────────────────────────────────────────────┐
+   │                 FILING (Freeze Valve Triggered)           │
+   │  Automatic stay halts external pressure                   │
+   │  Predator entry: DIP lenders, committees, 363 buyers      │
+   └───────────────────────────────────────────────────────────┘
+                     /                          \
+                    /                            \
+                   v                              v
+
+   ┌──────────────────────────────┐     ┌──────────────────────────────┐
+   │   DIP_FINANCING (Priming)    │     │      SALE_363 (Reset Valve)  │
+   │   Pressure: DIP restores     │     │      Pressure: liabilities    │
+   │   liquidity, primes stack    │     │      wiped, assets reset      │
+   │   Predators: DIP lenders     │     │      Predators: buyers        │
+   └──────────────────────────────┘     └──────────────────────────────┘
+                   \                              /
+                    \                            /
+                     \                          /
+                                v
+
+   ┌───────────────────────────────────────────────────────────┐
+   │               PLAN_NEGOTIATION (Pressure Redistribution)  │
+   │  Valuation fights, time pressure, liquidity burn          │
+   │  Predators: fulcrum creditors, juniors, sponsors          │
+   └───────────────────────────────────────────────────────────┘
+                                |
+                                | Valve: Plan Confirmation
+                                v
+
+   ┌───────────────────────────────────────────────────────────┐
+   │                     EMERGENCE (Pressure Normalized)       │
+   │  New capital structure, restored liquidity                │
+   │  Predators: NewCo equity investors, creditor-owners       │
+   └───────────────────────────────────────────────────────────┘
+
+----------------------------------------
+END OF HYDRAULIC DIAGRAM V2
